@@ -1,0 +1,27 @@
+@if (evenement(); as e) {
+  <article class="detail">
+    <app-badge-categorie [categorie]="e.categorie" />
+    <h1>{{ e.titre }}</h1>
+    <p>{{ e.description }}</p>
+    <p>Club : {{ e.club }}</p>
+    <p>Date : {{ e.date | date: 'EEE d MMM y, HH:mm' }}</p>
+    <p>Lieu : {{ e.lieu }}</p>
+    <p>{{ e.gratuit ? 'Gratuit' : 'Payant' }}</p>
+
+    <progress [value]="e.placesReservees" [max]="e.capacite" aria-label="Remplissage"></progress>
+    <p>{{ e.placesReservees }} / {{ e.capacite }} places réservées</p>
+    <p>{{ e.capacite - e.placesReservees | etatPlaces }}</p>
+
+    @if (e.date < maintenant) {
+      <p><strong>Terminé</strong></p>
+    } @else if (dejaInscrit()) {
+      <p><strong>Vous êtes déjà inscrit</strong></p>
+    } @else if (e.placesReservees < e.capacite) {
+      <a class="bouton" [routerLink]="['/evenements', e.id, 'reserver']">Réserver</a>
+    }
+  </article>
+} @else {
+  <p>Événement introuvable</p>
+}
+
+<p><a routerLink="/evenements">← Retour à la liste</a></p>
