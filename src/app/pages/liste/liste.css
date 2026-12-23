@@ -1,2 +1,2 @@
-.grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; }
-.compteur-favoris { font-weight: bold; }
+.filtres { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
+.filtres input, .filtres select { padding: 0.4rem; }
