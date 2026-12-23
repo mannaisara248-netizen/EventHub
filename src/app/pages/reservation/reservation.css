@@ -1,0 +1,3 @@
+form { display: flex; flex-direction: column; gap: 0.5rem; max-width: 24rem; }
+input, button { padding: 0.5rem; }
+small { color: #dc2626; }
