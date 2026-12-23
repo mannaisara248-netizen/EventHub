@@ -8,3 +8,5 @@ header {
 .logo { color: white; font-weight: bold; font-size: 1.3rem; text-decoration: none; }
 nav a { color: #cbd5e1; margin-left: 1rem; text-decoration: none; }
 nav a.actif { color: white; border-bottom: 2px solid white; }
+.nom { color: white; margin-left: 1.5rem; }
+button { margin-left: 0.5rem; cursor: pointer; }
