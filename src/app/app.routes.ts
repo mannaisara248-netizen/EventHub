@@ -31,4 +31,8 @@ export const routes: Routes = [
     path: 'connexion',
     loadComponent: () => import('./pages/connexion/connexion').then((m) => m.Connexion),
   },
+  {
+  path: '**',
+  loadComponent: () => import('./pages/introuvable/introuvable').then((m) => m.Introuvable),
+},
 ];
