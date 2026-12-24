@@ -8,7 +8,9 @@
     }
 
     @if (session.utilisateur(); as u) {
-      <a routerLink="/mes-reservations" routerLinkActive="actif">Mes réservations</a>
+      <a routerLink="/mes-reservations" routerLinkActive="actif">
+        Mes réservations ({{ reservations.mesReservations().length }})
+      </a>
       <span class="nom">{{ u.nom }}</span>
       <button type="button" (click)="deconnecter()">Déconnexion</button>
     } @else {
