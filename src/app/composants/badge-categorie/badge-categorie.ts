@@ -7,5 +7,5 @@ import { Categorie } from '../../modeles/evenement';
   templateUrl: './badge-categorie.html',
 })
 export class BadgeCategorie {
-  readonly categorie = input.required<Categorie>();
+  readonly categorie = input.required<Categorie>();// input valeur comes from the parent
 }

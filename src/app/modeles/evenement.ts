@@ -4,10 +4,10 @@ export interface Evenement {
  titre: string;
  description: string;
  categorie: Categorie;
- club: string; // ex. 'Club Robotique'
- date: Date; // date et heure de début
+ club: string;
+ date: Date; 
  lieu: string;
- capacite: number; // nombre total de places
+ capacite: number; 
  placesReservees: number;
  gratuit: boolean;
 }
